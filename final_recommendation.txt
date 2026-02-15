@@ -1,0 +1,16 @@
+
+A/B TEST RESULT: SIGNIFICANT
+
+The test group (ad) performed better than the control group (psa).
+
+Control Conversion Rate : 0.0179
+Test Conversion Rate    : 0.0255
+
+Absolute Lift : 0.769 percentage points
+Relative Lift : 43.09%
+
+P-value : 0.00000
+95% Confidence Interval : [0.595%, 0.943%]
+
+FINAL DECISION:
+Roll out the AD experience to all users because it significantly improves conversions.
